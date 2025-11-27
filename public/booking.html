@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Book Ticket - GoBus Station</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header><h1>Book Ticket</h1><a href="/">Home</a></header>
+  <main class="container">
+    <form id="booking-form">
+      <label for="bus">Select Bus</label>
+      <select id="bus" name="bus_id"></select>
+
+      <label for="name">Name</label>
+      <input id="name" name="passenger_name" required />
+
+      <label for="email">Email</label>
+      <input id="email" name="passenger_email" type="email" required/>
+
+      <label for="seat">Seat Number (optional)</label>
+      <input id="seat" name="seat_number"/>
+
+      <label for="amount">Amount (INR)</label>
+      <input id="amount" name="amount" type="number" step="0.01" required />
+
+      <button type="submit">Pay & Book (Stripe Test)</button>
+    </form>
+    <div id="msg"></div>
+  </main>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
